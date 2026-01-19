@@ -1,0 +1,26 @@
+nav {
+    margin-left: 7%;
+
+}
+
+ul li a {
+    color: rgba(152, 152, 152, 0.725);
+    text-decoration: none;
+
+
+}
+
+li {
+    list-style: none;
+    display: inline-block;
+    padding: 30px;
+    font-size: 30px;
+}
+
+li:hover {
+
+    transform: scale(1.1);
+    text-decoration: none;
+    transition: transform 0.5s ease;
+
+}

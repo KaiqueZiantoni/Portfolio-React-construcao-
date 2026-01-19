@@ -1,0 +1,56 @@
+.primeiro-texto {
+color: rgb(129, 129, 129);
+display: flex;
+flex-direction: column;
+justify-content: center;
+align-items: flex-start;
+margin-left: 10%;
+height: 70vh;
+font-family: "Roboto", sans-serif;
+}
+
+.primeiro-paragrafo {
+font-size: 20px;
+color: #e0e0e0ec;
+font-family: "Roboto", sans-serif;
+white-space: pre-line;
+}
+
+.glitch {
+color: #e0e0e0ed;
+font-size: 4rem;
+white-space: nowrap;
+overflow: hidden;
+border-right: 3px solid #ff6b00;
+
+
+animation:
+escrita 3.5s steps(22) forwards,
+cursor 0.5s infinite;
+width: 16ch;
+}
+
+.imagem-perfil {
+display: flex;
+flex-direction: column;
+align-items: end;
+justify-content: end;
+margin-left: 35%;
+height: 20vh;
+filter: grayscale(100%);
+transition: filter 0.5s ease;
+}
+
+.imagem-perfil:hover {
+filter: grayscale(0%);
+cursor: pointer;
+filter: grayscale(0%) drop-shadow(0 0 10px rgba(232, 93, 13, 0.8));
+transform: scale(1.02)
+}
+
+.img2 {
+width: 50%;
+border: 5px solid rgb(121, 121, 121);
+border-radius: 10px;
+box-shadow: 0 0 15px #00d5ff, 0 0 30px rgb(255, 255, 255);
+}
